@@ -1,0 +1,4 @@
+button:focus {
+    outline: '2px solid blue';
+    outline-offset: '3px'; /* Creates a 3px gap between the element and the outline */
+}

@@ -1,0 +1,115 @@
+// Iridescent SCSS Theme
+
+//Fonts
+$font-family: 'Helvetica Neue', sans-serif;
+$font-size: 16px;
+$font-weight: 600;
+
+//Base Palette:
+$iridescent-gray: #808080;
+$iridescent-lavender: #C9A0F8;
+$iridescent-pink: #FFADFA;
+$iridescent-mint: #85F4B7;
+$iridescent-sky: #70C6FF;
+$iridescent-purple: #61309A;
+$iridescent-maroon: #8D2546;
+$iridescent-teal: #186363;
+$iridescent-blue: #1443B8;
+$iridescent-slate: #414F54;
+$iridescent-black: #0B0B0B;
+$iridescent-white: #F3F3F3;
+$light-focus-color: #FF0000;
+$dark-focus-color: #0000FF;
+
+// Gradients
+$iridescent-gradient: linear-gradient(135deg, $iridescent-slate 0%, $iridescent-maroon 25%, $iridescent-purple 50%, $iridescent-teal 85%, $iridescent-slate 100%); //30% transparency
+$iridescent-sky-gradient: linear-gradient(90deg, $iridescent-sky, rgba($iridescent-blue, 0.7));
+$iridescent-lavender-gradient: linear-gradient(90deg, $iridescent-lavender, rgba($iridescent-purple, 0.7));
+$iridescent-mint-gradient: linear-gradient(90deg, $iridescent-mint, rgba($iridescent-teal, 0.7));
+$iridescent-pink-gradient: linear-gradient(90deg, $iridescent-pink, rgba($iridescent-maroon, 0.7));
+$iridescent-blue-gradient: linear-gradient(90deg, $iridescent-blue, rgba($iridescent-sky, 0.7));
+$iridescent-purple-gradient: linear-gradient(90deg, $iridescent-purple, rgba($iridescent-lavender, 0.7));
+$iridescent-teal-gradient: linear-gradient(90deg, $iridescent-teal, rgba($iridescent-mint, 0.7));
+$iridescent-maroon-gradient: linear-gradient(90deg, $iridescent-maroon, rgba($iridescent-pink, 0.7));
+
+// Light mode gradients
+$iridescent-gradient-light-blue: linear-gradient(90deg, $iridescent-lavender, $iridescent-sky);
+$iridescent-gradient-light-purple: linear-gradient(90deg, $iridescent-purple, $iridescent-pink);
+$iridescent-gradient-light-green: linear-gradient(90deg, $iridescent-blue, $iridescent-mint);
+$iridescent-gradient-light-red: linear-gradient(90deg, $iridescent-maroon, $iridescent-pink);
+
+//Dark mode gradients
+$iridescent-gradient-dark-blue: linear-gradient(90deg, $iridescent-purple, $iridescent-blue);
+$iridescent-gradient-dark-purple: linear-gradient(90deg, $iridescent-maroon, $iridescent-purple);
+$iridescent-gradient-dark-green: linear-gradient(90deg, $iridescent-blue, $iridescent-teal);
+$iridescent-gradient-dark-red: linear-gradient(90deg, $iridescent-maroon, $iridescent-pink);
+
+// --------------------------------------- Global styles ----------------------------------------
+/* Header styles */
+h1 {
+  font-size: 2.5em;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+
+h3 {
+  font-size: 1.75em;
+  margin-bottom: 0.75em;
+}
+
+/* Paragraph styles */
+p {
+  margin-bottom: 1em;
+}
+
+/* Link styles */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* List styles */
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+ol {
+  list-style-type: decimal;
+  margin-left: 20px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 32px;
+    background: $iridescent-gradient;
+    opacity: 0.3;
+}
+
+// theme-specific styles
+.light-mode {
+    background-color: $iridescent-white;
+    color: $iridescent-black;
+    .container {  
+        border-color: $iridescent-black;
+    } 
+}
+    
+.dark-mode {
+    background-color: $iridescent-black;
+    color: $iridescent-white; 
+    .container {  
+        border-color: $iridescent-white;
+    } 
+}
