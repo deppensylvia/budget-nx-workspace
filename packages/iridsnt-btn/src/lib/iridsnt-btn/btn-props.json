@@ -1,0 +1,1298 @@
+{
+    "dark": {
+        "primary" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "secondary" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "large" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "small" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "danger" : {
+            "default": {
+                "color": "iridescent-black",
+                "colorAlpha": 1,
+                "bgColor": "iridescent-pink",
+                "bgColorAlpha": 1,
+                "borderRadius": "16px",
+                "borderColor": "none",
+                "borderAlpha": 0,
+                "borderWidth": "none",
+                "boxShadow": "none",
+                "bgImage": "none"
+            },
+            "hover": {
+                "color": "iridescent-black",
+                "colorAlpha": 1,
+                "bgColor": "iridescent-pink",
+                "bgColorAlpha": 1,
+                "borderRadius": "16px",
+                "borderColor": "iridescent-black",
+                "borderAlpha": 1,
+                "borderWidth": "3px",
+                "boxShadow": [0, 4, 16, 4, "iridescent-pink", 1],
+                "bgImage": "none"
+            },
+            "active": {
+                "color": "iridescent-black",
+                "colorAlpha": 0,
+                "bgColor": "iridescent-pink",
+                "bgColorAlpha": 0.5,
+                "borderRadius": "16px",
+                "borderColor": "none",
+                "borderAlpha": 0,
+                "borderWidth": "none",
+                "boxShadow": [0, 4, 4, 4, "iridescent-black", 0.25, "inset"],
+                "bgImage": "none"
+            }
+        }
+    },
+    "light" : {
+         "primary" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "secondary" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "large" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "small" : {
+            "default": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "hover": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            },
+            "active": {
+                "blue": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "purple": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "green": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                },
+                "pink": {
+                    "color": "",
+                    "colorAlpha": 0,
+                    "bgColor": "",
+                    "bgColorAlpha": 0,
+                    "borderRadius": "",
+                    "borderColor": "",
+                    "borderAlpha": 0,
+                    "borderWidth": "",
+                    "boxShadow": "",
+                    "bgImage": ""
+                }
+            }
+        },
+        "danger" : {
+            "default": {
+                "color": "iridescent-white",
+                "colorAlpha": 1,
+                "bgColor": "iridescent-maroon",
+                "bgColorAlpha": 1,
+                "borderRadius": "16px",
+                "borderColor": "iridescent-black",
+                "borderAlpha": 0,
+                "borderWidth": "none",
+                "boxShadow": "none",
+                "bgImage": "none"
+            },
+            "hover": {
+                "color": "iridescent-white",
+                "colorAlpha": 1,
+                "bgColor": "iridescent-maroon",
+                "bgColorAlpha": 1,
+                "borderRadius": "16px",
+                "borderColor": "iridescent-white",
+                "borderAlpha": 1,
+                "borderWidth": "3px",
+                "boxShadow": [0, 4, 16, 4, "iridescent-maroon", 1],
+                "bgImage": "none"
+            },
+            "active": {
+                "color": "iridescent-white",
+                "colorAlpha": 1,
+                "bgColor": "iridescent-maroon",
+                "bgColorAlpha": 0.5,
+                "borderRadius": "16px",
+                "borderColor": "none",
+                "borderAlpha": 0,
+                "borderWidth": "none",
+                "boxShadow": [0, 4, 4, 4, "iridescent-black", 0.25, "inset"],
+                "bgImage": "none"
+            }
+        }
+    }
+}
